@@ -1,0 +1,18 @@
+## Backend
+backend/venv/
+backend/.venv/
+backend/.env
+backend/app/vector_store/*.index
+backend/app/vector_store/*.json
+backend/app/vector_store/thumbnails/*.png
+backend/app/data/slim_parts.json
+backend/__pycache__/
+backend/app/__pycache__/
+*.pyc
+
+## Frontend
+frontend/node_modules/
+frontend/dist/
+
+## OS
+.DS_Store
